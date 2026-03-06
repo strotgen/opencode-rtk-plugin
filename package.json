@@ -1,0 +1,49 @@
+{
+  "name": "opencode-rtk",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that rewrites bash tool commands through RTK for lower-token CLI output",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "src/index.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "rtk",
+    "cli",
+    "agent"
+  ],
+  "author": "Alfonso Gonzalez",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strotgen/opencode-rtk-plugin.git"
+  },
+  "homepage": "https://github.com/strotgen/opencode-rtk-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/strotgen/opencode-rtk-plugin/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.2.20",
+    "@types/bun": "latest",
+    "@types/node": "^22.13.9",
+    "bun-types": "^1.3.10",
+    "typescript": "^5.8.2"
+  }
+}
